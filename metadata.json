@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook Library",
+  "description": "Library management workspace for catalog records, circulation loans, member accounts, overdue fines, and CSV reporting powered by a Python SQLite backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
